@@ -28,5 +28,6 @@ public class LogoutTest extends BaseTest {
         Assert.assertTrue(driver.getCurrentUrl().contains("login"));
 
         System.out.println("Logout Successful");
+        System.out.println("Logout Successful");
     }
 }
